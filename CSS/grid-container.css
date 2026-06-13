@@ -1,0 +1,19 @@
+.flex-item {
+  flex-basis: calc(((100% / var(--flex-items) * var(--flex-item-span)) - (var(--flex-gap) * (var(--flex-items) - var(--flex-item-span)) / var(--flex-items))));
+}
+
+.flex-item-1 {
+  --flex-item-span: 1;
+}
+
+.flex-item-2 {
+  --flex-item-span: 2;
+}
+
+.flex-item-3 {
+  --flex-item-span: 3;
+}
+
+.flex-item-4 {
+  --flex-item-span: 4;
+}

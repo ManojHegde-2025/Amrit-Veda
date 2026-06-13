@@ -1,0 +1,10 @@
+.flex-container-12 {
+  display: flex;
+  flex-wrap: wrap;
+  --flex-items: 12;
+}
+
+.flex-gap-20 {
+  gap: 20px;
+  --flex-gap: 20px;
+}
