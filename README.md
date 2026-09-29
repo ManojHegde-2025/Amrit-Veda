@@ -86,4 +86,4 @@ The website includes:
 * Google Fonts (Tinos)
 * Ionicons
 
-** Website Link: ** https://amrit-veda.netlify.app
+**Website Link:** https://amrit-veda.netlify.app
